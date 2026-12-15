@@ -49,7 +49,7 @@
       <p class="eyebrow">Akwaaba · Welcome</p>
       <h1>A taste of home, <em>packed with care.</em></h1>
       <!-- PLACEHOLDER: hero text depends on what Akwaaba Packs sells and who it's for -->
-      <p class="lead">Tombrown, crunchy granola, brown sugar and kelewele spiced plantain chips. Ghanaian favourites, packed fresh in Kumasi.</p>
+      <p class="lead">Tombrown, crunchy granola, brown sugar and crispy plantain chips, plain or kelewele spiced. Ghanaian favourites, packed fresh in Kumasi.</p>
       <div class="hero-ctas">
         <a href="#" class="btn btn-wa js-wa" data-msg="Hello Akwaaba Packs, I'd like to order.">Order on WhatsApp</a>
         <a href="#products" class="btn btn-ghost">See our products</a>
@@ -82,13 +82,22 @@
     <div class="head reveal">
       <p class="eyebrow">Our products</p>
       <h2>Made the way it's made at home</h2>
-      <p>Wholesome Ghanaian breakfast staples and a crunchy plantain snack, packed fresh in Kumasi.</p>
+      <p>Wholesome Ghanaian breakfast staples and crunchy plantain snacks, packed fresh in Kumasi.</p>
     </div>
-    <div class="cards cards-4">
+    <nav class="tabs reveal" aria-label="Product groups">
+      <a href="#breakfast">☀️ Breakfast</a>
+      <a href="#snacks">🍌 Snacks</a>
+    </nav>
+
+    <div id="breakfast" class="group">
+      <div class="group-head reveal">
+        <h3>Breakfast</h3>
+        <p>Start the day the Ghanaian way.</p>
+      </div>
+      <div class="cards">
         <article class="card reveal">
           <img class="card-img" src="images/tombrown-pouches.jpg" width="800" height="600" alt="Tombrown Cereal Mix pouches" loading="lazy">
           <div class="card-body">
-            <span class="cat">Breakfast</span>
             <span class="tag">Bestseller</span>
             <h4>Tombrown Cereal Legume Mix</h4>
             <p>Roasted cereals and legumes, finely milled for a smooth, filling porridge. Great for the whole family, from babies to grandparents.</p>
@@ -99,7 +108,6 @@
         <article class="card reveal">
           <img class="card-img" src="images/granola-shelf.jpg" width="800" height="600" alt="Jars of Akwaaba Packs Crunchy Granola on a shop shelf" loading="lazy">
           <div class="card-body">
-            <span class="cat">Breakfast</span>
             <h4>Crunchy Granola</h4>
             <p>Toasted oats and crunchy clusters. Enjoy with milk, yoghurt or straight from the pack.</p>
             <p class="price ph">From GH₵ 00.00</p>
@@ -109,24 +117,47 @@
         <article class="card reveal">
           <img class="card-img" src="images/brown-sugar.jpg" width="800" height="600" alt="Jar of Akwaaba Packs brown sugar" loading="lazy">
           <div class="card-body">
-            <span class="cat">Breakfast</span>
             <h4>Brown Sugar</h4>
             <p>Natural brown sugar, the perfect partner for your Tombrown, porridge or tea.</p>
             <p class="price ph">From GH₵ 00.00</p>
             <a href="#" class="link js-wa" data-msg="Hello, I'd like to order Brown Sugar.">Order on WhatsApp →</a>
           </div>
         </article>
+      </div>
+    </div>
+
+    <div id="snacks" class="group">
+      <div class="group-head reveal">
+        <h3>Snacks</h3>
+        <p>Crispy, golden plantain, ready when you are.</p>
+      </div>
+      <div class="cards cards-2">
         <article class="card reveal">
-          <img class="card-img" src="images/plantain-chips.jpg" width="800" height="600" alt="Akwaaba Packs Kelewele spiced plantain chips in a pouch and jars" loading="lazy">
+          <img class="card-img" src="images/plantain-chips.jpg" width="800" height="600" alt="Akwaaba Packs plantain chips in a pouch and jars" loading="lazy">
           <div class="card-body">
-            <span class="cat">Snack</span>
             <span class="tag tag-new">New</span>
+            <h4>Crispy Plantain Chips</h4>
+            <p>Thin-sliced plantain, fried until golden and lightly salted. A classic Ghanaian snack, in pouches and family-size jars.</p>
+            <p class="price ph">From GH₵ 00.00</p>
+            <a href="#" class="link js-wa" data-msg="Hello, I'd like to order Crispy Plantain Chips.">Order on WhatsApp →</a>
+          </div>
+        </article>
+        <article class="card reveal">
+          <!-- PLACEHOLDER: designed tile until there's a Kelewele photo; replace with <img class="card-img" src="images/kelewele-chips.jpg" ...> -->
+          <div class="card-img kele-tile" role="img" aria-label="Kelewele Spiced Plantain Chips">
+            <span class="kele-name">Kelewele</span>
+            <span class="kele-sub">spiced plantain chips</span>
+            <span class="kele-notes">ginger · pepper · plantain</span>
+          </div>
+          <div class="card-body">
+            <span class="tag tag-hot">Spicy</span>
             <h4>Kelewele Spiced Plantain Chips</h4>
-            <p>Golden plantain, sliced thin and fried until crunchy, with a kelewele kick of ginger and pepper. In pouches and family-size jars.</p>
+            <p>All the flavour of street-side kelewele, with ginger and pepper, in a crunchy plantain chip.</p>
             <p class="price ph">From GH₵ 00.00</p>
             <a href="#" class="link js-wa" data-msg="Hello, I'd like to order Kelewele Spiced Plantain Chips.">Order on WhatsApp →</a>
           </div>
         </article>
+      </div>
     </div>
 
     <p class="center reveal"><a href="#" class="btn btn-wa js-wa" data-msg="Hello Akwaaba Packs, I'd like to order a mix of products.">Order a mix on WhatsApp</a></p>
@@ -141,9 +172,9 @@
     </div>
     <div class="reveal">
       <span class="tag tag-new">Just launched</span>
-      <h2>Kelewele Spiced Plantain Chips</h2>
-      <p>Our newest snack: everything you love about kelewele, in a crunchy chip. Golden plantain with ginger and pepper, in resealable pouches and family-size jars.</p>
-      <a href="#" class="btn btn-wa js-wa" data-msg="Hello, I'd like to order the new Kelewele Spiced Plantain Chips.">Order plantain chips</a>
+      <h2>Crispy Plantain Chips</h2>
+      <p>Our newest snack: golden plantain, sliced thin and fried until perfectly crunchy. Available in resealable pouches and family-size jars.</p>
+      <a href="#" class="btn btn-wa js-wa" data-msg="Hello, I'd like to order the new Crispy Plantain Chips.">Order plantain chips</a>
     </div>
   </div>
 </section>
