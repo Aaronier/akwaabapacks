@@ -1,6 +1,6 @@
 <?php
 // ===== SETTINGS — change these =====
-$to   = 'info@akwaabapacks.com';      // PLACEHOLDER: where enquiries are delivered
+$to   = 'info@akwaabapacks.com';      // where enquiries are delivered
 $from = 'no-reply@akwaabapacks.com';  // must be a mailbox/domain on your Hostinger account
 // ===================================
 

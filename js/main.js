@@ -1,6 +1,6 @@
 // ===== SETTINGS — change these =====
-// PLACEHOLDER: WhatsApp number in international format, digits only (e.g. 233241234567)
-const WHATSAPP_NUMBER = '233000000000';
+// WhatsApp number in international format, digits only (Ghana 054 581 3731 -> 233545813731)
+const WHATSAPP_NUMBER = '233545813731';
 // ===================================
 
 // WhatsApp links: every element with class "js-wa" opens a chat with its data-msg pre-filled
