@@ -243,5 +243,11 @@ img.card-img,.kele-tile{aspect-ratio:1/1;width:100%;height:auto;object-fit:cover
 .about-img img.tall{aspect-ratio:1/1}
 @media (min-width:900px){ .about-img img.tall{aspect-ratio:4/5} }
 
-.serve-photo{width:100%;max-height:420px;aspect-ratio:auto;object-fit:cover;object-position:50% 60%;border-radius:var(--radius);margin-bottom:22px}
+/* Who we serve: photo at its natural shape beside the stacked cards */
+.serve-layout{display:grid;gap:22px;align-items:center}
+.serve-photo{width:100%;max-width:440px;height:auto;margin:0 auto;border-radius:var(--radius);box-shadow:0 14px 34px rgba(0,0,0,.12)}
+.serve-stack .serve-item{text-align:left;display:grid;grid-template-columns:auto 1fr;column-gap:16px;align-items:start}
+.serve-stack .serve-item .icon{grid-row:span 2;margin:0}
+@media (min-width:640px){ .serve-grid.serve-stack{grid-template-columns:1fr} }
+@media (min-width:900px){ .serve-layout{grid-template-columns:1fr 1.1fr;gap:48px} .serve-grid.serve-stack{grid-template-columns:1fr} }
 .card-img.kele-tile{flex-direction:column;background:radial-gradient(circle at 25% 20%,rgba(255,255,255,.18) 0 18%,transparent 19%),radial-gradient(circle at 80% 85%,rgba(255,255,255,.12) 0 22%,transparent 23%),linear-gradient(140deg,#e08a1e,var(--red) 70%,#8f2d1f)}
