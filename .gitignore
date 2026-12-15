@@ -1,0 +1,9 @@
+# Server-only secrets (keep out of Git)
+config.php
+.env
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

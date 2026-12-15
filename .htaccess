@@ -1,0 +1,9 @@
+# Keep repository/docs files out of public view (they are deployed with the site)
+<FilesMatch "^(README\.md|\.gitignore|\.gitkeep|\.htaccess)$">
+  Require all denied
+</FilesMatch>
+
+# Force HTTPS
+RewriteEngine On
+RewriteCond %{HTTPS} off
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
