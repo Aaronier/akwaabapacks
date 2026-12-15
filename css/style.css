@@ -165,3 +165,19 @@ footer{background:#14352a;color:rgba(255,255,255,.75);padding:32px 0;font-size:.
   .about-grid,.contact-grid{grid-template-columns:1fr 1fr;gap:64px}
   .foot{flex-direction:row;justify-content:space-between;text-align:left}
 }
+
+/* Product groups */
+.tabs{display:flex;justify-content:center;gap:10px;margin:-16px 0 40px;flex-wrap:wrap}
+.tabs a{padding:10px 20px;border-radius:999px;background:var(--white);font-weight:600;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.tabs a:hover{background:var(--gold)}
+.group{margin-bottom:56px;scroll-margin-top:80px}
+.group-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;border-bottom:2px solid var(--sand);padding-bottom:10px;margin-bottom:22px}
+.group-head h3{font-size:1.7rem;margin:0}
+.group-head p{color:var(--muted)}
+.card h4{font-family:Fraunces,Georgia,serif;font-size:1.2rem;color:var(--green);line-height:1.2;margin-bottom:8px}
+.tag{display:inline-block;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;background:var(--gold);color:var(--ink);padding:3px 10px;border-radius:999px;margin-bottom:10px}
+.tag-hot{background:var(--red);color:#fff}
+img.card-img{width:100%;aspect-ratio:4/3;object-fit:cover}
+@media (min-width:900px){
+  .cards-2{grid-template-columns:repeat(2,1fr);max-width:calc((100% - 44px) * 2 / 3 + 22px)}
+}
