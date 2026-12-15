@@ -8,7 +8,7 @@
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
 body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65;-webkit-font-smoothing:antialiased}
-img{max-width:100%;display:block}
+img{max-width:100%;height:auto;display:block}
 a{color:inherit;text-decoration:none}
 h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.15;color:var(--green)}
 h2{font-size:clamp(1.9rem,5vw,2.7rem);margin-bottom:14px}
@@ -180,4 +180,41 @@ footer{background:#14352a;color:rgba(255,255,255,.75);padding:32px 0;font-size:.
 img.card-img{width:100%;aspect-ratio:4/3;object-fit:cover}
 @media (min-width:900px){
   .cards-2{grid-template-columns:repeat(2,1fr);max-width:calc((100% - 44px) * 2 / 3 + 22px)}
+}
+
+/* Hero photo */
+.hero-photo{position:relative;max-width:420px;margin:0 auto}
+.hero-photo img{border-radius:22px;box-shadow:0 30px 60px rgba(0,0,0,.35);transform:rotate(2deg);aspect-ratio:900/1136;object-fit:cover;width:100%}
+.hero-badge{position:absolute;left:-10px;bottom:24px;background:var(--gold);color:var(--green);font-weight:800;padding:10px 16px;border-radius:999px;box-shadow:0 8px 20px rgba(0,0,0,.25);font-size:.9rem}
+.hero-badge::before{content:"✓ "}
+
+.tag-new{background:var(--wa);color:#fff}
+
+/* Spotlight */
+.spotlight{background:#173b2d;color:#fff}
+.spotlight h2{color:#fff}
+.spotlight p{opacity:.9;margin-bottom:24px}
+.spot-grid{display:grid;gap:32px;align-items:center}
+.spot-media video{width:100%;border-radius:var(--radius);aspect-ratio:16/9;object-fit:cover;background:#000;box-shadow:0 20px 40px rgba(0,0,0,.35);display:block}
+
+/* Trust / FDA */
+.trust{background:var(--white)}
+.trust-grid{display:grid;gap:32px;align-items:center}
+.trust-img img{border-radius:var(--radius);box-shadow:0 10px 30px rgba(0,0,0,.12);transition:transform .25s}
+.trust-img:hover img{transform:scale(1.02)}
+.trust p{color:var(--muted);margin-bottom:12px}
+.cert-no{display:inline-block;background:var(--sand);padding:8px 16px;border-radius:999px;color:var(--ink)!important}
+
+/* Gallery */
+.gallery-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.gallery-grid img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px}
+
+/* About photo */
+.about-img img.tall{border-radius:var(--radius);aspect-ratio:4/5;object-fit:cover;width:100%}
+
+@media (min-width:900px){
+  .spot-grid{grid-template-columns:1.3fr 1fr;gap:56px}
+  .trust-grid{grid-template-columns:1fr 1.2fr;gap:56px}
+  .gallery-grid{grid-template-columns:repeat(3,1fr);gap:16px}
+  .hero-photo{max-width:440px}
 }
