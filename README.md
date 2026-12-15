@@ -16,3 +16,7 @@ Anything not yet confirmed is marked `PLACEHOLDER` in the code and shown with a 
 ## Updating
 Edit locally → `git commit` → `git push`. Hostinger auto-deploys `main` into `public_html`.
 Don't edit files directly on the server — they get overwritten on the next deploy.
+
+## Caching
+`index.html` loads `css/style.css?v=…` and `js/main.js?v=…`. **Bump the `?v=` number whenever CSS or JS changes**,
+otherwise visitors' browsers may keep the old file and the page looks broken (e.g. huge icons).
