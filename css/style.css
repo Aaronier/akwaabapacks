@@ -236,3 +236,9 @@ img.card-img{width:100%;aspect-ratio:4/3;object-fit:cover}
 .kele-name{font-family:Fraunces,Georgia,serif;font-weight:800;font-style:italic;font-size:clamp(2.4rem,7vw,3.2rem);line-height:1;text-shadow:0 3px 12px rgba(0,0,0,.25)}
 .kele-sub{font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:.8rem;margin-top:6px;opacity:.95}
 .kele-notes{margin-top:16px;font-size:.78rem;background:rgba(0,0,0,.18);padding:5px 14px;border-radius:999px}
+
+/* Image fit: never stretch, always crop neatly (also fixes Safari flex stretching) */
+img.card-img,.kele-tile{aspect-ratio:1/1;width:100%;height:auto;object-fit:cover;flex:none;align-self:stretch}
+.hero-photo img,.about-img img.tall,.trust-img img{height:auto;object-fit:cover}
+.about-img img.tall{aspect-ratio:1/1}
+@media (min-width:900px){ .about-img img.tall{aspect-ratio:4/5} }
