@@ -67,12 +67,13 @@ form.addEventListener('submit', async e => {
   btn.disabled = false; btn.textContent = 'Send message';
 });
 
-// Hero photo slider: fades every 5 s, arrows, dots, swipe; pauses on hover
+// Hero photo slider: slides sideways every 5 s, arrows, dots, swipe; pauses on hover
 (() => {
   const root = document.querySelector('.hero-slider');
   if (!root) return;
   const slides = [...root.querySelectorAll('.slide')];
   const dotsWrap = root.querySelector('.sl-dots');
+  const track = root.querySelector('.track');
   let i = 0, timer;
   const dots = slides.map((_, n) => {
     const d = document.createElement('button');
@@ -85,6 +86,7 @@ form.addEventListener('submit', async e => {
     slides[i].classList.remove('active'); dots[i].classList.remove('on');
     i = (n + slides.length) % slides.length;
     slides[i].classList.add('active'); dots[i].classList.add('on');
+    track.style.transform = `translateX(-${i * 100}%)`;
     slides[(i + 1) % slides.length].loading = 'eager';
   }
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
