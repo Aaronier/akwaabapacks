@@ -66,3 +66,40 @@ form.addEventListener('submit', async e => {
   }
   btn.disabled = false; btn.textContent = 'Send message';
 });
+
+// Hero photo slider: fades every 5 s, arrows, dots, swipe; pauses on hover
+(() => {
+  const root = document.querySelector('.hero-slider');
+  if (!root) return;
+  const slides = [...root.querySelectorAll('.slide')];
+  const dotsWrap = root.querySelector('.sl-dots');
+  let i = 0, timer;
+  const dots = slides.map((_, n) => {
+    const d = document.createElement('button');
+    d.setAttribute('aria-label', `Show photo ${n + 1}`);
+    d.addEventListener('click', () => { go(n); restart(); });
+    dotsWrap.appendChild(d);
+    return d;
+  });
+  function go(n) {
+    slides[i].classList.remove('active'); dots[i].classList.remove('on');
+    i = (n + slides.length) % slides.length;
+    slides[i].classList.add('active'); dots[i].classList.add('on');
+    slides[(i + 1) % slides.length].loading = 'eager';
+  }
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function restart() { clearInterval(timer); if (!reduce) timer = setInterval(() => go(i + 1), 5000); }
+  root.querySelector('.sl-prev').addEventListener('click', () => { go(i - 1); restart(); });
+  root.querySelector('.sl-next').addEventListener('click', () => { go(i + 1); restart(); });
+  root.addEventListener('mouseenter', () => clearInterval(timer));
+  root.addEventListener('mouseleave', restart);
+  let x0 = null;
+  root.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, {passive: true});
+  root.addEventListener('touchend', e => {
+    if (x0 === null) return;
+    const dx = e.changedTouches[0].clientX - x0;
+    if (Math.abs(dx) > 40) { go(i + (dx < 0 ? 1 : -1)); restart(); }
+    x0 = null;
+  });
+  go(0); restart();
+})();
